@@ -15,18 +15,18 @@ Creating a new token is a two stage process. Firstly you define the basic settin
 Step 1
 ------
 
-[http://androidtoken.googlecode.com/svn/trunk/docs/images/createStep1.Png]
+![Step 1](https://github.com/markmcavoy/androidtoken/blob/wiki/createStep1.Png)
 
-  1 Select the type of token to create, this can either be an Event Token or a Time Token
-  1 Enter a name for the token, this is the name which will be displayed for the token.
-  1 Enter a serial number, your server administrator should be able to supply you this value.
-  1 Select the length of the OTP that the application will generate
-  1 For Time Tokens you should also set the time step of either 30 seconds or 60 seconds. Your server administrator will be able to supply the correct value.
+1.   Select the type of token to create, this can either be an Event Token or a Time Token
+1.    Enter a name for the token, this is the name which will be displayed for the token.
+1.    Enter a serial number, your server administrator should be able to supply you this value.
+1.    Select the length of the OTP that the application will generate
+1.    For Time Tokens you should also set the time step of either 30 seconds or 60 seconds. Your server administrator will be able to supply the correct value.
 
 Step 2
 ------
 
-[http://androidtoken.googlecode.com/svn/trunk/docs/images/createStep2.Png]
+![Step 2](https://github.com/markmcavoy/androidtoken/blob/wiki/createStep2.Png)
 
 You now need to enter the seed value for the token. Here you have three options to entry/generate the seed.
 
