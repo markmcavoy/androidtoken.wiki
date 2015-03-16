@@ -17,11 +17,11 @@ Step 1
 
 [http://androidtoken.googlecode.com/svn/trunk/docs/images/createStep1.Png]
 
-  # Select the type of token to create, this can either be an Event Token or a Time Token
-  # Enter a name for the token, this is the name which will be displayed for the token.
-  # Enter a serial number, your server administrator should be able to supply you this value.
-  # Select the length of the OTP that the application will generate
-  # For Time Tokens you should also set the time step of either 30 seconds or 60 seconds. Your server administrator will be able to supply the correct value.
+  - Select the type of token to create, this can either be an Event Token or a Time Token
+  - Enter a name for the token, this is the name which will be displayed for the token.
+  - Enter a serial number, your server administrator should be able to supply you this value.
+  - Select the length of the OTP that the application will generate
+  - For Time Tokens you should also set the time step of either 30 seconds or 60 seconds. Your server administrator will be able to supply the correct value.
 
 Step 2
 ------
@@ -30,11 +30,12 @@ Step 2
 
 You now need to enter the seed value for the token. Here you have three options to entry/generate the seed.
 
-  # *Direct Entry* - Select this option to enter the hexadecimal value used as the seed. This should be either 128 or 160 bit in length
-  # *Generate Random Seed* - Select this option to have the application generate a random 160 bit seed value. You will need to write this down and tell you're server administrator this value.
-  # *Seed from Password* - This will generate a 160 bit seed using a alphanumeric password. Getting a user to enter a hexadecimal string into the Direct Entry option could be come cumbersome, therefore this is a simple way of generating a seed which is easy to enter for the user. (You can read more about Seed from Password below)
+  - **Direct Entry** - Select this option to enter the hexadecimal value used as the seed. This should be either 128 or 160 bit in length
+  - **Generate Random Seed** - Select this option to have the application generate a random 160 bit seed value. You will need to write this down and tell you're server administrator this value.
+  - **Seed from Password** - This will generate a 160 bit seed using a alphanumeric password. Getting a user to enter a hexadecimal string into the Direct Entry option could be come cumbersome, therefore this is a simple way of generating a seed which is easy to enter for the user. (You can read more about Seed from Password below)
 
-= Server Administrator Guide =
+Server Administrator Guide
+--------------------------
 
 Android Token is a OATH software token for the Android platform, tokens defined in application can be used as direct replacement for hardware tokens.
 
@@ -42,11 +43,11 @@ The application supports all the options defined in both specification.
 
 As a minimum you should provider each Android Token user with the following information to setup the token
 
-  # *Token Type* - Defines the token as either Event or Time based
-  # *Serial* - This should a unique alpha-numeric value which defines the token within your OATH server.
-  # *OTP Length* - Defines the length of the OTP produced
-  # *Time Step* - (Only required for Time Tokens) Defines the time in seconds that need to elapse before a new OTP is generated.
-  # *Seed Value* - This should either be a hexadecimal string of 128 or 160 bits or a password used to create a seed using _Seed from Password_ function.
+  - **Token Type** - Defines the token as either Event or Time based
+  - **Serial** - This should a unique alpha-numeric value which defines the token within your OATH server.
+  - **OTP Length** - Defines the length of the OTP produced
+  - **Time Step** - (Only required for Time Tokens) Defines the time in seconds that need to elapse before a new OTP is generated.
+  - **Seed Value** - This should either be a hexadecimal string of 128 or 160 bits or a password used to create a seed using _Seed from Password_ function.
 
 *Its important that all the information above matches the information held on the OATH servre for that token.* 
 
