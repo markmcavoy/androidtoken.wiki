@@ -17,11 +17,11 @@ Step 1
 
 [http://androidtoken.googlecode.com/svn/trunk/docs/images/createStep1.Png]
 
-  - Select the type of token to create, this can either be an Event Token or a Time Token
-  - Enter a name for the token, this is the name which will be displayed for the token.
-  - Enter a serial number, your server administrator should be able to supply you this value.
-  - Select the length of the OTP that the application will generate
-  - For Time Tokens you should also set the time step of either 30 seconds or 60 seconds. Your server administrator will be able to supply the correct value.
+  1 Select the type of token to create, this can either be an Event Token or a Time Token
+  1 Enter a name for the token, this is the name which will be displayed for the token.
+  1 Enter a serial number, your server administrator should be able to supply you this value.
+  1 Select the length of the OTP that the application will generate
+  1 For Time Tokens you should also set the time step of either 30 seconds or 60 seconds. Your server administrator will be able to supply the correct value.
 
 Step 2
 ------
@@ -49,7 +49,7 @@ As a minimum you should provider each Android Token user with the following info
   - **Time Step** - (Only required for Time Tokens) Defines the time in seconds that need to elapse before a new OTP is generated.
   - **Seed Value** - This should either be a hexadecimal string of 128 or 160 bits or a password used to create a seed using _Seed from Password_ function.
 
-*Its important that all the information above matches the information held on the OATH servre for that token.* 
+*Its important that all the information above matches the information held on the OATH server for that token.* 
 
 Seed from Password
 ------------------
